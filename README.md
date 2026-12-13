@@ -23,14 +23,14 @@ The app does not silently change protected settings. Buttons only open Android's
 
 ## Build
 
-Requirements: Android Studio, JDK 17, Android SDK Platform 36, and Gradle 8.13 or newer compatible with Android Gradle Plugin 8.13.2.
+Requirements: current Android Studio that supports Android Gradle Plugin 9.1.1, JDK 17, Android SDK Platform 37, and Gradle 9.3.1.
 
 1. Clone this repository and open it in Android Studio.
-2. Generate a wrapper if one is not present: `gradle wrapper --gradle-version 8.13`.
-3. Run `./gradlew :app:assembleDebug` (Windows: `gradlew.bat :app:assembleDebug`).
-4. Install `app/build/outputs/apk/debug/app-debug.apk` on your Android device.
+2. Sync the Gradle project and install Android SDK Platform 37 when prompted.
+3. Run the app configuration on an Android 10+ device or emulator.
+4. To build from a terminal, run gradle :app:assembleDebug with Gradle 9.3.1 installed.
 
-A GitHub Actions workflow also attempts a debug build on pushes and pull requests. A successful build has not been independently verified from this editing session.
+The app targets Android 16 (API 36) while compiling against API 37 for its current AndroidX dependencies. A GitHub Actions workflow builds a debug APK and uploads it as a workflow artifact.
 
 ## Device hardening checklist
 
