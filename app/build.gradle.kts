@@ -7,7 +7,7 @@ plugins {
 
 android {
     namespace = "com.sentinel.device"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "com.sentinel.device"
