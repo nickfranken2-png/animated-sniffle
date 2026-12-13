@@ -1,21 +1,15 @@
 # Security Policy
 
-## Supported Versions
+## Project status
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+Sentinel is an early-stage Android security companion. It is not a certified security product and must not be relied on as the sole protection for a device.
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+## Reporting a vulnerability
 
-## Reporting a Vulnerability
+Please do not publish exploit details or sensitive device data in a public issue. Use GitHub's private vulnerability reporting feature for this repository if it is enabled. If private reporting is unavailable, contact the repository owner privately through GitHub.
 
-Use this section to tell people how to report a vulnerability.
+Include the affected version or commit, Android version/API level, device model where relevant, reproduction steps, and the impact. Do not include passwords, authentication tokens, personal data, or other secrets.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+## Scope
+
+Reports involving Sentinel's source code, build configuration, permissions, privacy, or security-check correctness are in scope. Android OS vulnerabilities and third-party app vulnerabilities should be reported to their respective maintainers.
